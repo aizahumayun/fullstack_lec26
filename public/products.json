@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Smart Watch",
+    "price": 25000,
+    "category": "Electronics",
+    "quantity": 5,
+    "rating": 4
+  },
+  {
+    "name": "Running Shoes",
+    "price": 7000,
+    "category": "Fitness",
+    "quantity": 12,
+    "rating": 5
+  },
+  {
+    "name":"dress",
+    "price": 30000,
+    "category": "Clothing",
+    "quantity": 7,
+    "rating": 4
+  },
+  {
+    "name": "Sunglasses",
+    "price": 1500,
+    "category": "Assersories",
+    "quantity": 20,
+    "rating": 3
+  }
+]
